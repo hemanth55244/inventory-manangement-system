@@ -2,10 +2,8 @@ import { useEffect, useState } from 'react';
 import { useInventory } from '../context/InventoryContext';
 import { useAuth } from '../context/AuthContext';
 import { 
-  Package, 
   Plus, 
   Search, 
-  Filter, 
   Edit, 
   Trash2, 
   AlertTriangle,

@@ -74,7 +74,7 @@ export const AuthProvider = ({ children }) => {
               token: state.token
             }
           });
-        } catch (error) {
+        } catch {
           dispatch({ type: 'AUTH_ERROR' });
         }
       } else {

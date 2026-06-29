@@ -4,8 +4,6 @@ import { useAuth } from '../context/AuthContext';
 import { 
   Package, 
   BarChart3, 
-  Users, 
-  Truck, 
   Activity, 
   LogOut, 
   Menu, 

@@ -3,8 +3,6 @@ import { useInventory } from '../context/InventoryContext';
 import { useNavigate } from 'react-router-dom';
 import { 
   Package, 
-  Users, 
-  Truck, 
   AlertTriangle, 
   DollarSign, 
   Activity,

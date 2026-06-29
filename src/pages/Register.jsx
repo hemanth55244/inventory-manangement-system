@@ -59,7 +59,7 @@ const Register = () => {
       } else {
         setError(result.message);
       }
-    } catch (error) {
+    } catch {
       setError('Registration failed. Please try again.');
     } finally {
       setLoading(false);
